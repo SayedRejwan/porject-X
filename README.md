@@ -46,6 +46,11 @@ This repository currently contains the complete **curriculum architecture, techn
 | [docs/build-plan/01-implementation-roadmap.md](docs/build-plan/01-implementation-roadmap.md) | Concrete Phase 0–4 software build roadmap, target application folder layout, sprint milestones, MVP deliverables, and testing strategy. |
 | [docs/build-plan/02-content-authoring-and-lab-spec.md](docs/build-plan/02-content-authoring-and-lab-spec.md) | Standardized MDX/JSON lesson format, interactive lab & auto-grader schemas, open biological dataset catalog, and content production workflow. |
 
+### 5. Deep-Dive Study Guides
+| Guide | Topics Covered |
+| :--- | :--- |
+| [docs/guides/complexity-mastery/README.md](docs/guides/complexity-mastery/README.md) | **Complexity Mastery (7 Chapters, A–Z):** Big-O ($O$), Big-Omega ($\Omega$), Big-Theta ($\Theta$), Time & Space Complexity, Combinatorial/NP-Hardness in Biology, Sequence Entropy, Bio-ML Sample Complexity ($p \gg n$), Dynamical/Network Complexity, and Hardware/I/O/Agentic AI Complexity. |
+
 ---
 
 ## Core Design Principles
