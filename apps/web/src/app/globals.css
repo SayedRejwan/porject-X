@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+:root {
+  --bg-canvas: #070b14;
+  --bg-surface: #0d1424;
+  --bg-elevated: #121c31;
+  --border-subtle: #1e2d4a;
+  --text-primary: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+body {
+  background: radial-gradient(circle at 20% 0%, #101b36 0%, #070b14 55%, #050810 100%);
+  color: var(--text-primary);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+/* Clean custom scrollbars for scientific panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a101f;
+}
+::-webkit-scrollbar-thumb {
+  background: #233554;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334e7a;
+}
+
+/* React Flow dark theme tweaks */
+.react-flow__controls button {
+  background-color: #121c31 !important;
+  color: #e2e8f0 !important;
+  border-color: #1e2d4a !important;
+}
+.react-flow__controls button:hover {
+  background-color: #1e2d4a !important;
+}

@@ -60,10 +60,39 @@ This repository currently contains the complete **curriculum architecture, techn
 
 ---
 
+## Quickstart — Run the Phase 1 Interactive MVP Locally
+
+### 1. Start the FastAPI Bio-Tools & Agent Backend (`localhost:8000`)
+```powershell
+cd "services/api"
+uv sync --extra dev
+uv run uvicorn app.main:app --reload --port 8000
+```
+
+### 2. Start the Next.js Interactive Workbench (`localhost:3000`)
+```powershell
+cd "apps/web"
+npm install
+npm run dev
+```
+
+Or run both together on Windows PowerShell:
+```powershell
+.\scripts\dev.ps1
+```
+
+### Live MVP Routes
+- `/` — **Course Hub, 4-Layer Bio-AI Stack & 15-Module Track 3 Roadmap**
+- `/learn/enzyme-kinetics-ode` — **Part 1 (Basic):** Michaelis–Menten Drug Inhibition & Genetic Toggle Switch ODE Playground + Socratic Bio-Tutor
+- `/learn/structure-mutation-inspector` — **Part 2 (Intermediate):** Live UniProt + AlphaFold DB 3D Protein & Missense Mutation Inspector (`3Dmol.js` pLDDT viewer)
+- `/studio` — **Part 3 (Advanced):** Live Multi-Agent Bio-Discovery Flow Studio (`React Flow` DAG + SSE streaming + UniProt/AlphaFold/EuropePMC/ChEMBL + Scientific Critic)
+
+---
+
 ## Status
 
 - [x] Phase 0: Complete Curriculum Plan, Agentic AI Architecture & Platform Engineering Blueprint
-- [ ] Phase 1: MVP Platform Scaffold (Next.js + FastAPI + Interactive Track 3 Demo Labs)
-- [ ] Phase 2: In-Browser Python Sandbox (Pyodide) + Live Socratic Bio-Tutor
-- [ ] Phase 3: Agentic Flow Studio + Grounded Bio-Tool Connectors (UniProt, PDB, AlphaFold, PubMed, RDKit)
-- [ ] Phase 4: Full Track 1–3 Content Rollout, Auto-Graded Capstones & Learner Portfolios
+- [x] Phase 1: MVP Platform Scaffold (Next.js + FastAPI + 3 Live Track 3 Vertical-Slice Interactive Labs + Grounded Bio-APIs)
+- [ ] Phase 2: In-Browser Python Sandbox (Pyodide) + Auto-Graded Part 1 Labs
+- [ ] Phase 3: Visual Custom Node Editor + Full Parts 2–3 Curriculum & Benchmarks
+- [ ] Phase 4: User Accounts, Portfolios & Tracks 1–2 Expansion
